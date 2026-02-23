@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Engagement Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Client Engagement Tracker</h1>
+    <form id="workForm">
+      <input type="text" id="client" placeholder="Client Name" required />
+      <input type="date" id="date" required />
+      <input type="number" id="hours" placeholder="Hours Worked" required />
+      <textarea id="notes" placeholder="Task Description"></textarea>
+      <button type="submit">Log Work</button>
+    </form>
+    <h2>Logged Work</h2>
+    <table id="logTable">
+      <thead><tr><th>Client</th><th>Date</th><th>Hours</th><th>Task</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
